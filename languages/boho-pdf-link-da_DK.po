@@ -1,0 +1,99 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: boho PDF Link1.0.0\n"
+"Report-Msgid-Bugs-To: mailto:oldrup@proton.me\n"
+"POT-Creation-Date: 2026-08-12 07:54+0000\n"
+"PO-Revision-Date: 2026-11-27 10:15+0000\n"
+"Last-Translator: \n"
+"Language-Team: Danish\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Loco-Version: 2.8.8; wp-7.1; php-8.3.29\n"
+"X-Domain: boho-pdf-link\n"
+"Language: da_DK\n"
+"Plural-Forms: nplurals=2; plural=n != 1;"
+
+#: render.php:55
+msgid "(PDF)"
+msgstr "(PDF)"
+
+#. Author of the plugin
+msgid "Bjarne Oldrup"
+msgstr "Bjarne Oldrup"
+
+#: block.json:1
+msgctxt "block description"
+msgid "Displays a PDF document link using its Media Library thumbnail preview."
+msgstr ""
+"Viser et PDF-dokumentlink ved hjælp af miniaturebilledet fra "
+"mediebiblioteket."
+
+#: block.json:1
+msgctxt "block style label"
+msgid "Link Below"
+msgstr "Link Under"
+
+#: block.json:1
+msgctxt "block style label"
+msgid "Link Bottom"
+msgstr "Link Bund"
+
+#: block.json:1
+msgctxt "block style label"
+msgid "Link Center"
+msgstr "Link Midt"
+
+#: block.json:1
+msgctxt "block style label"
+msgid "Link Top"
+msgstr "Link Top"
+
+#: block.json:1
+msgctxt "block title"
+msgid "PDF Link"
+msgstr "PDF fil"
+
+#. Name of the plugin
+#| msgid "boho PDF Link"
+msgid "Boho PDF Link"
+msgstr "Boho PDF Link"
+
+#: boho-pdf-link.php:59
+#| msgid "Boho PDF Link:"
+msgid "boho PDF Link:"
+msgstr "Boho PDF Link:"
+
+#. Description of the plugin
+#| msgid ""
+#| "Displays a PDF document link using its Media Library thumbnail preview."
+msgid ""
+"Displays a PDF document link using its Media Library thumbnail preview using "
+"CSS only."
+msgstr ""
+"Viser et PDF-dokumentlink ved hjælp af miniaturebilledet fra "
+"mediebiblioteket."
+
+#: render.php:38
+msgid "Download Document"
+msgstr "Hent dokument"
+
+#. URI of the plugin
+msgid "https://github.com/oldrup/boho-pdf-link"
+msgstr "https://github.com/oldrup/boho-pdf-link"
+
+#. Author URI of the plugin
+#| msgid "https://oldrup.dk/"
+msgid "https://oldrup.dev"
+msgstr "https://oldrup.dev/"
+
+#: boho-pdf-link.php:60
+msgid ""
+"Your server environment is missing Imagick or Ghostscript. The plugin will "
+"still function, but will display a generic fallback icon instead of a PDF "
+"thumbnail."
+msgstr ""
+"Dit servermiljø mangler Imagick eller Ghostscript. Pluginet vil stadig "
+"fungere, men vil vise et generisk standardikon i stedet for et PDF-"
+"miniaturebillede."
