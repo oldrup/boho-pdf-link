@@ -1,10 +1,10 @@
 <?php
 /**
  * Plugin Name:       Boho PDF Link
- * Plugin URI:        https://github.com/oldrup/boho-pdf-link
+ * Plugin URI:        https://codeberg.org/oldrup/boho-pdf-link
  * Description:       Displays a PDF document link using its Media Library thumbnail preview using CSS only.
- * Version:           1.6.0
- * Requires at least: 6.9
+ * Version:           1.6.1
+ * Requires at least: 7.0
  * Requires PHP:      8.3
  * Author:            Bjarne Oldrup
  * Author URI:        https://oldrup.dev

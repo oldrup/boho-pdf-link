@@ -2,9 +2,9 @@
 
 Adds a native WordPress Block Editor block that links to PDFs with Media Library thumbnails.
 
-- **Version:** 1.6.0
-- **Requires:** WordPress 6.9+, PHP 8.3+
-- **Tested up to:** WordPress 7.1
+- **Version:** 1.6.1
+- **Requires:** WordPress 7.0+, PHP 8.3+
+- **Tested up to:** WordPress 7.2
 - **License:** GPL-2.0-or-later
 
 **Tags:** pdf, block, gutenberg, media-library, accessibility
@@ -71,6 +71,9 @@ As of October 2026, the plugin has been tested with Twenty Twenty-Five, Greyd, a
 The saved link remains on the front end. The thumbnail is added with CSS, so it disappears when the plugin stylesheet is no longer loaded. In the editor, WordPress may report the block as unavailable; choose to keep its content to preserve the link.
 
 ## Changelog
+
+### 1.6.1
+- Tested with WordPress 7.2 and moved repo to codeberg
 
 ### 1.6.0
 

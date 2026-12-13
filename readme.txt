@@ -1,10 +1,10 @@
 === Boho PDF Link ===
 Contributors: oldrup
 Tags: pdf, block, gutenberg, media-library, accessibility
-Requires at least: 6.9
-Tested up to: 7.1
+Requires at least: 7.0
+Tested up to: 7.2
 Requires PHP: 8.3
-Stable tag: 1.6.0
+Stable tag: 1.6.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -75,6 +75,9 @@ As of September 2026, the plugin has been tested with Twenty Twenty-Five, Greyd,
 1. The PDF Link block in the Gutenberg editor.
 
 == Changelog ==
+
+= 1.6.1 =
+- Tested with WordPress 7.2 and moved repo to codeberg
 
 = 1.6.0 =
 * Boho branding and plugin home
